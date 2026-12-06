@@ -1,4 +1,4 @@
-import{r as Sn,j as Fn}from"./react-DxdQDRP7.js";import{b as Ic,S as Uc,V as Fo}from"./data-zqLSqQ1C.js";/**
+import{r as Sn,j as Fn}from"./react-DxdQDRP7.js";import{b as Ic,S as Uc,V as Fo}from"./data-D-IRFGc9.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT
